@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit marketing with Codex"
+  short_description: "Find Reddit leads and manage useful contributions"
+  default_prompt: "Use $redylot-reddit-codex to find source-backed Reddit opportunities for my business and prepare a useful reply."
